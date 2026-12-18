@@ -5,6 +5,7 @@
 > This project is not affiliated with or endorsed by Shawn Lukas.
 
 ![Onyx Community Dark in DataGrip: SQL editor and data grid](screenshots/dark-data-grid.png)
+![Onyx Community Light in DataGrip: analytics queries](screenshots/light-analytics.png)
 
 ## About
 
@@ -30,13 +31,17 @@ included in this plugin.
 
 ## Screenshots
 
-**Onyx Community Dark: schema script with execution results**
+### Schema script
 
-![Onyx Community Dark: schema script](screenshots/dark-schema.png)
+| Dark | Light |
+|---|---|
+| ![Onyx Community Dark: schema script](screenshots/dark-schema.png) | ![Onyx Community Light: schema script](screenshots/light-schema.png) |
 
-**Onyx Community Dark: seed data with inlay hints and a recursive CTE**
+### Seed data
 
-![Onyx Community Dark: seed data](screenshots/dark-seed-data.png)
+| Dark | Light |
+|---|---|
+| ![Onyx Community Dark: seed data](screenshots/dark-seed-data.png) | ![Onyx Community Light: seed data](screenshots/light-seed-data.png) |
 
 ## How faithful is this port?
 
