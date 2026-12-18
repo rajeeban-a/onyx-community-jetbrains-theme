@@ -4,8 +4,7 @@
 > monochromatic theme by **Shawn Lukas**, used with the author's permission.
 > This project is not affiliated with or endorsed by Shawn Lukas.
 
-![Onyx Community Dark](screenshots/dark.png)
-![Onyx Community Light](screenshots/light.png)
+![Onyx Community Dark in DataGrip: SQL editor and data grid](screenshots/dark-data-grid.png)
 
 ## About
 
@@ -28,6 +27,16 @@ Settings → Appearance & Behavior → Appearance → Theme.
 Shawn recommends his fonts [Lukas Sans](https://fonts.shawnlukas.com/sans) and
 [Lukas Mono](https://fonts.shawnlukas.com/mono) to go with the theme. They are not
 included in this plugin.
+
+## Screenshots
+
+**Onyx Community Dark: schema script with execution results**
+
+![Onyx Community Dark: schema script](screenshots/dark-schema.png)
+
+**Onyx Community Dark: seed data with inlay hints and a recursive CTE**
+
+![Onyx Community Dark: seed data](screenshots/dark-seed-data.png)
 
 ## How faithful is this port?
 

@@ -1,5 +1,8 @@
 jetbrains/build/
 .DS_Store
 
+# Local sample SQL used only for taking screenshots
+screenshot-samples/
+
 # Original Zed theme by Shawn Lukas: kept locally for reference, not redistributed
 onyx.json
