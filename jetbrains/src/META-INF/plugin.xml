@@ -1,0 +1,36 @@
+<idea-plugin>
+  <id>com.github.rajeeban-a.onyx-community-theme</id>
+  <name>Onyx Community Theme</name>
+  <version>1.0.0</version>
+  <vendor url="https://github.com/rajeeban-a/onyx-community-jetbrains-theme">rajeeban-a</vendor>
+
+  <description><![CDATA[
+    <p><b>Unofficial community port</b> of <a href="https://theme.shawnlukas.com">Onyx</a>,
+    the minimal monochromatic theme by <b>Shawn Lukas</b>, used with the author's permission.
+    This project is not affiliated with or endorsed by Shawn Lukas.</p>
+    <p>A minimal, monochromatic <b>Islands</b> theme for DataGrip and other JetBrains IDEs, in dark and light variants:</p>
+    <ul>
+      <li><b>Onyx Community Dark</b>: near-black surfaces, soft grey syntax and a single blue accent</li>
+      <li><b>Onyx Community Light</b>: the same calm palette on a light background</li>
+    </ul>
+    <p>Each variant includes a matching editor color scheme, tuned for SQL in DataGrip.</p>
+    <p>An official version may come from Shawn Lukas in the future. When it does, please use it instead.</p>
+    <p>Source and issues: <a href="https://github.com/rajeeban-a/onyx-community-jetbrains-theme">github.com/rajeeban-a/onyx-community-jetbrains-theme</a></p>
+  ]]></description>
+
+  <change-notes><![CDATA[
+    <p><b>1.0.0</b></p>
+    <ul>
+      <li>Initial release: Onyx Community Dark and Onyx Community Light Islands themes with matching editor color schemes.</li>
+    </ul>
+  ]]></change-notes>
+
+  <idea-version since-build="253"/>
+
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="com.github.rajeeban-a.onyx-community.dark" path="/themes/onyx_community_dark.theme.json"/>
+    <themeProvider id="com.github.rajeeban-a.onyx-community.light" path="/themes/onyx_community_light.theme.json"/>
+  </extensions>
+</idea-plugin>

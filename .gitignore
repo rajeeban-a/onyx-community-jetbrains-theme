@@ -1,0 +1,5 @@
+jetbrains/build/
+.DS_Store
+
+# Original Zed theme by Shawn Lukas: kept locally for reference, not redistributed
+onyx.json
