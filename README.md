@@ -32,10 +32,6 @@ it instead. This port will link to it and may be retired.
 Then choose **Onyx Community Dark** or **Onyx Community Light** under
 Settings → Appearance & Behavior → Appearance → Theme.
 
-Shawn recommends his fonts [Lukas Sans](https://fonts.shawnlukas.com/sans) and
-[Lukas Mono](https://fonts.shawnlukas.com/mono) to go with the theme. They are not
-included in this plugin.
-
 ## Screenshots
 
 ### Schema script
