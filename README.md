@@ -1,5 +1,11 @@
 # Onyx Community Theme for JetBrains IDEs
 
+[![Get from JetBrains Marketplace](https://img.shields.io/badge/Get%20from-JetBrains%20Marketplace-000000?style=for-the-badge&logo=jetbrains&logoColor=white)](https://plugins.jetbrains.com/plugin/37479)
+
+[![Version](https://img.shields.io/jetbrains/plugin/v/37479?label=Marketplace&color=0090ff)](https://plugins.jetbrains.com/plugin/37479)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/37479?color=444444)](https://plugins.jetbrains.com/plugin/37479)
+[![Rating](https://img.shields.io/jetbrains/plugin/r/rating/37479?color=444444)](https://plugins.jetbrains.com/plugin/37479)
+
 > **Unofficial community port** of [Onyx](https://theme.shawnlukas.com), the minimal
 > monochromatic theme by **Shawn Lukas**, used with the author's permission.
 > This project is not affiliated with or endorsed by Shawn Lukas.
@@ -18,7 +24,8 @@ it instead. This port will link to it and may be retired.
 
 ## Install
 
-- **Marketplace:** Settings → Plugins → Marketplace → search "Onyx Community Theme"
+- **Marketplace:** install from the [plugin page](https://plugins.jetbrains.com/plugin/37479),
+  or go to Settings → Plugins → Marketplace and search "Onyx Community Theme"
 - **From disk:** download the `.jar` from [Releases](../../releases), then
   Settings → Plugins → ⚙ → Install Plugin from Disk…
 
